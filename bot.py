@@ -3,8 +3,7 @@ from telegram.ext import ApplicationBuilder,CommandHandler,ContextTypes
 from pypdf import PdfReader
 import os
 import subprocess
-TOKEN="8472848852:AAE7mR2IFwdqAJ2yhsQfR9T3rG60g5jcR-w"
-
+TOKEN="enter you bot token or key"
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text("Bot is active and running!")
 
@@ -130,3 +129,4 @@ Chapter Content:
     return result.stdout
 if __name__ == "__main__":
     main()
+
